@@ -1,0 +1,116 @@
+{
+  "image_width": 259,
+  "image_height": 194,
+  "components": [
+    {
+      "type": "service",
+      "label": "View",
+      "bbox": [
+        9,
+        14,
+        52,
+        39
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Parameter",
+      "bbox": [
+        16,
+        63,
+        71,
+        89
+      ],
+      "confidence": 0.64
+    },
+    {
+      "type": "service",
+      "label": "Requestword",
+      "bbox": [
+        76,
+        50,
+        131,
+        77
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Argument",
+      "bbox": [
+        84,
+        14,
+        131,
+        39
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "database",
+      "label": "Oracle",
+      "bbox": [
+        137,
+        14,
+        178,
+        40
+      ],
+      "confidence": 0.66
+    },
+    {
+      "type": "database",
+      "label": "Database",
+      "bbox": [
+        124,
+        50,
+        173,
+        76
+      ],
+      "confidence": 0.68
+    },
+    {
+      "type": "service",
+      "label": "Controller",
+      "bbox": [
+        111,
+        86,
+        165,
+        113
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Post",
+      "bbox": [
+        118,
+        123,
+        151,
+        150
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "external_system",
+      "label": "User Interface",
+      "bbox": [
+        190,
+        51,
+        238,
+        77
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "JSP",
+      "bbox": [
+        196,
+        85,
+        222,
+        111
+      ],
+      "confidence": 0.64
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "image_width": 217,
+  "image_height": 232,
+  "components": [
+    {
+      "type": "external_system",
+      "label": "vWorks Robot",
+      "bbox": [32, 10, 204, 84],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Mrgoat",
+      "bbox": [48, 31, 103, 55],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Move",
+      "bbox": [142, 31, 189, 55],
+      "confidence": 0.6
+    },
+    {
+      "type": "external_system",
+      "label": "Linux scktop PC",
+      "bbox": [11, 94, 205, 221],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "MainControl",
+      "bbox": [46, 137, 109, 161],
+      "confidence": 0.65
+    },
+    {
+      "type": "service",
+      "label": "PathMonitor",
+      "bbox": [132, 137, 192, 161],
+      "confidence": 0.65
+    },
+    {
+      "type": "service",
+      "label": "Environment",
+      "bbox": [46, 176, 110, 201],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "OrderAgent",
+      "bbox": [47, 203, 110, 219],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "CellDecomposition",
+      "bbox": [130, 176, 194, 201],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "CellDecomposition",
+      "bbox": [130, 203, 194, 219],
+      "confidence": 0.62
+    }
+  ]
+}

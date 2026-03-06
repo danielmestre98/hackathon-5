@@ -1,0 +1,24 @@
+{
+  "image_width": 198,
+  "image_height": 254,
+  "components": [
+    {
+      "type": "service",
+      "label": "ZOWE",
+      "bbox": [5, 110, 57, 162],
+      "confidence": 0.63
+    },
+    {
+      "type": "service",
+      "label": "BMC",
+      "bbox": [63, 6, 191, 123],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "LNK",
+      "bbox": [61, 127, 191, 245],
+      "confidence": 0.6
+    }
+  ]
+}

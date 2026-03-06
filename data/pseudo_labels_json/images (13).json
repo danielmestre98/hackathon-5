@@ -1,0 +1,105 @@
+{
+  "image_width": 236,
+  "image_height": 213,
+  "components": [
+    {
+      "type": "client",
+      "label": "Workbench",
+      "bbox": [
+        100,
+        20,
+        138,
+        42
+      ],
+      "confidence": 0.38
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        12,
+        63,
+        91,
+        119
+      ],
+      "confidence": 0.43
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        146,
+        63,
+        224,
+        119
+      ],
+      "confidence": 0.43
+    },
+    {
+      "type": "database",
+      "label": "",
+      "bbox": [
+        15,
+        131,
+        92,
+        158
+      ],
+      "confidence": 0.4
+    },
+    {
+      "type": "database",
+      "label": "",
+      "bbox": [
+        143,
+        131,
+        221,
+        158
+      ],
+      "confidence": 0.4
+    },
+    {
+      "type": "storage",
+      "label": "",
+      "bbox": [
+        14,
+        173,
+        69,
+        203
+      ],
+      "confidence": 0.34
+    },
+    {
+      "type": "storage",
+      "label": "",
+      "bbox": [
+        79,
+        173,
+        134,
+        203
+      ],
+      "confidence": 0.34
+    },
+    {
+      "type": "storage",
+      "label": "",
+      "bbox": [
+        143,
+        173,
+        198,
+        203
+      ],
+      "confidence": 0.34
+    },
+    {
+      "type": "storage",
+      "label": "",
+      "bbox": [
+        202,
+        173,
+        232,
+        203
+      ],
+      "confidence": 0.28
+    }
+  ]
+}

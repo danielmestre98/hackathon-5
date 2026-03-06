@@ -1,0 +1,50 @@
+{
+  "image_width": 480,
+  "image_height": 360,
+  "components": [
+    {
+      "type": "user",
+      "label": "Products Manager",
+      "bbox": [
+        57,
+        165,
+        96,
+        235
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "user",
+      "label": "Chief Editor",
+      "bbox": [
+        406,
+        77,
+        446,
+        146
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "user",
+      "label": "Online Customer",
+      "bbox": [
+        407,
+        170,
+        446,
+        239
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "user",
+      "label": "Customer Support Officer",
+      "bbox": [
+        406,
+        258,
+        446,
+        327
+      ],
+      "confidence": 0.78
+    }
+  ]
+}

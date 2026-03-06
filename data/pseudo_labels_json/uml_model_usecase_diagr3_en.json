@@ -1,0 +1,28 @@
+{
+  "image_width": 758,
+  "image_height": 554,
+  "components": [
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [
+        10,
+        106,
+        67,
+        184
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "Sales Manager",
+      "bbox": [
+        679,
+        196,
+        750,
+        274
+      ],
+      "confidence": 0.9
+    }
+  ]
+}

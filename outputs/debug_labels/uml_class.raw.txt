@@ -1,0 +1,12 @@
+{
+  "image_width": 1023,
+  "image_height": 1005,
+  "components": [
+    {
+      "type": "database",
+      "label": "Data Bases",
+      "bbox": [52, 320, 324, 575],
+      "confidence": 0.87
+    }
+  ]
+}

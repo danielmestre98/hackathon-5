@@ -1,0 +1,83 @@
+{
+  "image_width": 843,
+  "image_height": 746,
+  "components": [
+    {
+      "type": "client",
+      "label": "ATM Machine",
+      "bbox": [
+        57,
+        35,
+        185,
+        123
+      ],
+      "confidence": 0.85
+    },
+    {
+      "type": "client",
+      "label": "Customer Station",
+      "bbox": [
+        13,
+        205,
+        124,
+        315
+      ],
+      "confidence": 0.86
+    },
+    {
+      "type": "client",
+      "label": "Card Reader",
+      "bbox": [
+        152,
+        353,
+        265,
+        461
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "database",
+      "label": "Bank Database",
+      "bbox": [
+        317,
+        132,
+        435,
+        243
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "service",
+      "label": "Web Page",
+      "bbox": [
+        336,
+        480,
+        458,
+        589
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "client",
+      "label": "Employee Station",
+      "bbox": [
+        682,
+        21,
+        798,
+        114
+      ],
+      "confidence": 0.86
+    },
+    {
+      "type": "client",
+      "label": "Client Desktop",
+      "bbox": [
+        678,
+        248,
+        803,
+        362
+      ],
+      "confidence": 0.88
+    }
+  ]
+}

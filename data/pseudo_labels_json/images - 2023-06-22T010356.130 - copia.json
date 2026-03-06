@@ -1,0 +1,17 @@
+{
+  "image_width": 195,
+  "image_height": 259,
+  "components": [
+    {
+      "type": "external_system",
+      "label": "Guia de automação",
+      "bbox": [
+        54,
+        44,
+        73,
+        64
+      ],
+      "confidence": 0.35
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "image_width": 600,
+  "image_height": 514,
+  "components": [
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [524, 19, 556, 63],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [527, 185, 558, 229],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [524, 357, 558, 401],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [525, 462, 556, 505],
+      "confidence": 0.9
+    },
+    {
+      "type": "service",
+      "label": "User Sign-In",
+      "bbox": [301, 35, 424, 85],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Remember Me",
+      "bbox": [316, 97, 425, 138],
+      "confidence": 0.82
+    },
+    {
+      "type": "auth",
+      "label": "Single Sign-On",
+      "bbox": [306, 154, 432, 208],
+      "confidence": 0.8
+    },
+    {
+      "type": "service",
+      "label": "Calculate Total",
+      "bbox": [296, 231, 438, 286],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Payment By Credit",
+      "bbox": [325, 365, 456, 419],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Payment By PayPal",
+      "bbox": [325, 439, 457, 495],
+      "confidence": 0.82
+    },
+    {
+      "type": "auth",
+      "label": "Customer Authentication",
+      "bbox": [132, 66, 285, 127],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "View/Update Shopping Cart",
+      "bbox": [134, 196, 293, 262],
+      "confidence": 0.8
+    },
+    {
+      "type": "service",
+      "label": "Calculate Taxes and Shipping",
+      "bbox": [138, 265, 289, 343],
+      "confidence": 0.8
+    },
+    {
+      "type": "service",
+      "label": "Payment",
+      "bbox": [152, 358, 274, 416],
+      "confidence": 0.8
+    },
+    {
+      "type": "service",
+      "label": "Checkout",
+      "bbox": [0, 196, 112, 264],
+      "confidence": 0.8
+    }
+  ]
+}

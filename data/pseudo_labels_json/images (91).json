@@ -1,0 +1,72 @@
+{
+  "image_width": 268,
+  "image_height": 188,
+  "components": [
+    {
+      "type": "user",
+      "label": "SysEngineer",
+      "bbox": [
+        222,
+        7,
+        251,
+        39
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "user",
+      "label": "Supervisor",
+      "bbox": [
+        220,
+        98,
+        251,
+        130
+      ],
+      "confidence": 0.77
+    },
+    {
+      "type": "user",
+      "label": "MaintenanceCrew",
+      "bbox": [
+        224,
+        142,
+        257,
+        174
+      ],
+      "confidence": 0.76
+    },
+    {
+      "type": "external_system",
+      "label": "<<actor>> Sensor",
+      "bbox": [
+        4,
+        49,
+        33,
+        74
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "external_system",
+      "label": "<<actor>> StorageDevice",
+      "bbox": [
+        226,
+        45,
+        262,
+        74
+      ],
+      "confidence": 0.63
+    },
+    {
+      "type": "external_system",
+      "label": "<<actor>> Actuator",
+      "bbox": [
+        224,
+        69,
+        261,
+        101
+      ],
+      "confidence": 0.62
+    }
+  ]
+}

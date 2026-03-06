@@ -1,0 +1,72 @@
+{
+  "image_width": 278,
+  "image_height": 181,
+  "components": [
+    {
+      "type": "user",
+      "label": "Browser",
+      "bbox": [
+        23,
+        54,
+        74,
+        79
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "client",
+      "label": "Mobile Phone Application",
+      "bbox": [
+        15,
+        100,
+        90,
+        134
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "Controller",
+      "bbox": [
+        154,
+        53,
+        208,
+        79
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "service",
+      "label": "Service",
+      "bbox": [
+        157,
+        98,
+        205,
+        126
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "database",
+      "label": "DAO",
+      "bbox": [
+        236,
+        82,
+        271,
+        106
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "database",
+      "label": "MySQL",
+      "bbox": [
+        235,
+        134,
+        271,
+        160
+      ],
+      "confidence": 0.84
+    }
+  ]
+}

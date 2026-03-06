@@ -1,0 +1,105 @@
+{
+  "image_width": 600,
+  "image_height": 1049,
+  "components": [
+    {
+      "type": "service",
+      "label": "License Status",
+      "bbox": [
+        30,
+        88,
+        241,
+        211
+      ],
+      "confidence": 0.76
+    },
+    {
+      "type": "service",
+      "label": "License Services Net",
+      "bbox": [
+        58,
+        301,
+        212,
+        435
+      ],
+      "confidence": 0.77
+    },
+    {
+      "type": "service",
+      "label": "HASP .Net Runtime",
+      "bbox": [
+        39,
+        523,
+        253,
+        672
+      ],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "License Services Java",
+      "bbox": [
+        378,
+        60,
+        574,
+        183
+      ],
+      "confidence": 0.77
+    },
+    {
+      "type": "service",
+      "label": "HASP Java Native Interface Proxy",
+      "bbox": [
+        379,
+        272,
+        575,
+        447
+      ],
+      "confidence": 0.73
+    },
+    {
+      "type": "service",
+      "label": "HASP Java Native Interface",
+      "bbox": [
+        377,
+        576,
+        574,
+        752
+      ],
+      "confidence": 0.73
+    },
+    {
+      "type": "service",
+      "label": "Vendor HASP Licensing Windows Runtime",
+      "bbox": [
+        167,
+        714,
+        430,
+        864
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Sentinel HASP Local License Manager",
+      "bbox": [
+        167,
+        880,
+        430,
+        1011
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "TCP/IP Protocol Driver",
+      "bbox": [
+        168,
+        1010,
+        428,
+        1049
+      ],
+      "confidence": 0.62
+    }
+  ]
+}

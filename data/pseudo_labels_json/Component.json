@@ -1,0 +1,83 @@
+{
+  "image_width": 478,
+  "image_height": 444,
+  "components": [
+    {
+      "type": "service",
+      "label": "First Component",
+      "bbox": [
+        33,
+        48,
+        205,
+        110
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "Another Component",
+      "bbox": [
+        264,
+        48,
+        448,
+        110
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "Second Component",
+      "bbox": [
+        101,
+        170,
+        267,
+        231
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "Example 1",
+      "bbox": [
+        299,
+        167,
+        407,
+        231
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "database",
+      "label": "MySql",
+      "bbox": [
+        294,
+        248,
+        454,
+        352
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "storage",
+      "label": "Folder 3",
+      "bbox": [
+        329,
+        292,
+        420,
+        337
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "storage",
+      "label": "Frame 4",
+      "bbox": [
+        328,
+        382,
+        420,
+        426
+      ],
+      "confidence": 0.62
+    }
+  ]
+}

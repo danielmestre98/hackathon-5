@@ -1,0 +1,50 @@
+{
+  "image_width": 1440,
+  "image_height": 960,
+  "components": [
+    {
+      "type": "service",
+      "label": "Order",
+      "bbox": [
+        260,
+        442,
+        458,
+        593
+      ],
+      "confidence": 0.92
+    },
+    {
+      "type": "service",
+      "label": "Product",
+      "bbox": [
+        921,
+        151,
+        1122,
+        301
+      ],
+      "confidence": 0.92
+    },
+    {
+      "type": "service",
+      "label": "Customer",
+      "bbox": [
+        923,
+        416,
+        1122,
+        566
+      ],
+      "confidence": 0.92
+    },
+    {
+      "type": "service",
+      "label": "Account",
+      "bbox": [
+        923,
+        684,
+        1122,
+        834
+      ],
+      "confidence": 0.92
+    }
+  ]
+}

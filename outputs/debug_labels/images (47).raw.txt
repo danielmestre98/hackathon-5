@@ -1,0 +1,36 @@
+{
+  "image_width": 225,
+  "image_height": 225,
+  "components": [
+    {
+      "type": "client",
+      "label": "Employee System Interface",
+      "bbox": [10, 39, 54, 86],
+      "confidence": 0.6
+    },
+    {
+      "type": "storage",
+      "label": "Data Storage Back-end",
+      "bbox": [171, 39, 214, 86],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Web Server",
+      "bbox": [90, 84, 134, 129],
+      "confidence": 0.7
+    },
+    {
+      "type": "client",
+      "label": "Employer Device",
+      "bbox": [10, 130, 54, 176],
+      "confidence": 0.62
+    },
+    {
+      "type": "client",
+      "label": "Employee Device",
+      "bbox": [171, 130, 214, 176],
+      "confidence": 0.62
+    }
+  ]
+}

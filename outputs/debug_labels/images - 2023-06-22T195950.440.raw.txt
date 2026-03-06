@@ -1,0 +1,24 @@
+{
+  "image_width": 268,
+  "image_height": 188,
+  "components": [
+    {
+      "type": "service",
+      "label": "Webserver\nEmbedded Web Server\nApache\nws_apache-01",
+      "bbox": [16, 93, 102, 165],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "Webserver\nDatabase Server\nPostgreSQL\npg_adapter-01",
+      "bbox": [124, 9, 250, 79],
+      "confidence": 0.71
+    },
+    {
+      "type": "service",
+      "label": "Webserver\nJMS Provider\nApache ActiveMQ\namq_adapter-01",
+      "bbox": [124, 110, 250, 180],
+      "confidence": 0.7
+    }
+  ]
+}

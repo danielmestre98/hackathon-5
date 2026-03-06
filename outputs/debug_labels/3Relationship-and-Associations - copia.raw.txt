@@ -1,0 +1,30 @@
+{
+  "image_width": 588,
+  "image_height": 493,
+  "components": [
+    {
+      "type": "user",
+      "label": "Registered-User",
+      "bbox": [58, 130, 98, 200],
+      "confidence": 0.78
+    },
+    {
+      "type": "client",
+      "label": "Web-Browser",
+      "bbox": [12, 255, 75, 346],
+      "confidence": 0.74
+    },
+    {
+      "type": "user",
+      "label": "New-User",
+      "bbox": [118, 336, 161, 406],
+      "confidence": 0.77
+    },
+    {
+      "type": "auth",
+      "label": "User-Authentication-Service",
+      "bbox": [444, 166, 513, 231],
+      "confidence": 0.86
+    }
+  ]
+}

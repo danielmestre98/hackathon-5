@@ -1,0 +1,50 @@
+{
+  "image_width": 680,
+  "image_height": 460,
+  "components": [
+    {
+      "type": "database",
+      "label": "DatabaseConnect",
+      "bbox": [
+        17,
+        28,
+        298,
+        152
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "SensorRead",
+      "bbox": [
+        389,
+        26,
+        656,
+        168
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "NodeMain",
+      "bbox": [
+        55,
+        260,
+        303,
+        410
+      ],
+      "confidence": 0.65
+    },
+    {
+      "type": "service",
+      "label": "SerialRead",
+      "bbox": [
+        406,
+        264,
+        656,
+        410
+      ],
+      "confidence": 0.64
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "image_width": 1170,
+  "image_height": 658,
+  "components": [
+    {
+      "type": "user",
+      "label": "Inspector",
+      "bbox": [
+        230,
+        148,
+        260,
+        220
+      ],
+      "confidence": 0.84
+    },
+    {
+      "type": "service",
+      "label": "InspectionList",
+      "bbox": [
+        374,
+        142,
+        448,
+        206
+      ],
+      "confidence": 0.73
+    },
+    {
+      "type": "service",
+      "label": "InspectionForm",
+      "bbox": [
+        503,
+        237,
+        573,
+        300
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "SafetyInspection Controller",
+      "bbox": [
+        668,
+        142,
+        738,
+        206
+      ],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "SafetyInspection : SafetyInspection",
+      "bbox": [
+        804,
+        142,
+        874,
+        206
+      ],
+      "confidence": 0.69
+    },
+    {
+      "type": "service",
+      "label": "InspectionList",
+      "bbox": [
+        1049,
+        142,
+        1123,
+        206
+      ],
+      "confidence": 0.68
+    }
+  ]
+}

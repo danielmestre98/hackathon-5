@@ -1,0 +1,50 @@
+{
+  "image_width": 225,
+  "image_height": 225,
+  "components": [
+    {
+      "type": "database",
+      "label": "Library Management System",
+      "bbox": [
+        6,
+        25,
+        105,
+        121
+      ],
+      "confidence": 0.66
+    },
+    {
+      "type": "client",
+      "label": "Librarian PC",
+      "bbox": [
+        133,
+        29,
+        214,
+        116
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Web Server",
+      "bbox": [
+        18,
+        140,
+        95,
+        205
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Server",
+      "bbox": [
+        122,
+        137,
+        205,
+        207
+      ],
+      "confidence": 0.68
+    }
+  ]
+}

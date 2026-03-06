@@ -1,0 +1,39 @@
+{
+  "image_width": 318,
+  "image_height": 159,
+  "components": [
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [
+        3,
+        6,
+        71,
+        29
+      ],
+      "confidence": 0.76
+    },
+    {
+      "type": "client",
+      "label": "Web Portal",
+      "bbox": [
+        112,
+        6,
+        180,
+        29
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "database",
+      "label": "DB Server",
+      "bbox": [
+        229,
+        6,
+        285,
+        29
+      ],
+      "confidence": 0.8
+    }
+  ]
+}

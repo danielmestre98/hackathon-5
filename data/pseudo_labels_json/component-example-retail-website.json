@@ -1,0 +1,83 @@
+{
+  "image_width": 850,
+  "image_height": 591,
+  "components": [
+    {
+      "type": "service",
+      "label": "SearchEngine",
+      "bbox": [
+        174,
+        141,
+        314,
+        212
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Shopping Cart",
+      "bbox": [
+        175,
+        301,
+        316,
+        372
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "auth",
+      "label": "Authentication",
+      "bbox": [
+        175,
+        442,
+        316,
+        513
+      ],
+      "confidence": 0.87
+    },
+    {
+      "type": "service",
+      "label": "Inventory",
+      "bbox": [
+        575,
+        139,
+        695,
+        210
+      ],
+      "confidence": 0.83
+    },
+    {
+      "type": "service",
+      "label": "Orders",
+      "bbox": [
+        571,
+        309,
+        692,
+        380
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Customers",
+      "bbox": [
+        571,
+        429,
+        692,
+        500
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Accounts",
+      "bbox": [
+        604,
+        526,
+        724,
+        591
+      ],
+      "confidence": 0.77
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "image_width": 278,
+  "image_height": 182,
+  "components": [
+    {
+      "type": "service",
+      "label": "Landing page",
+      "bbox": [104, 11, 174, 38],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Foo",
+      "bbox": [18, 66, 74, 79],
+      "confidence": 0.35
+    },
+    {
+      "type": "service",
+      "label": "Food",
+      "bbox": [18, 87, 74, 100],
+      "confidence": 0.33
+    },
+    {
+      "type": "service",
+      "label": "Bar",
+      "bbox": [18, 108, 74, 121],
+      "confidence": 0.32
+    },
+    {
+      "type": "service",
+      "label": "Activity?",
+      "bbox": [111, 151, 168, 169],
+      "confidence": 0.3
+    }
+  ]
+}

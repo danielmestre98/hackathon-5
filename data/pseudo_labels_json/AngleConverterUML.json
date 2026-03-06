@@ -1,0 +1,61 @@
+{
+  "image_width": 635,
+  "image_height": 325,
+  "components": [
+    {
+      "type": "service",
+      "label": "AngleController",
+      "bbox": [
+        0,
+        14,
+        474,
+        183
+      ],
+      "confidence": 0.56
+    },
+    {
+      "type": "service",
+      "label": "AngleService",
+      "bbox": [
+        531,
+        74,
+        630,
+        138
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "client",
+      "label": "AngleConverterView",
+      "bbox": [
+        139,
+        236,
+        290,
+        315
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "AngleWorker",
+      "bbox": [
+        344,
+        240,
+        466,
+        312
+      ],
+      "confidence": 0.52
+    },
+    {
+      "type": "service",
+      "label": "SwingWork",
+      "bbox": [
+        523,
+        241,
+        634,
+        312
+      ],
+      "confidence": 0.46
+    }
+  ]
+}

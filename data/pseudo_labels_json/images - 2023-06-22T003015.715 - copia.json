@@ -1,0 +1,28 @@
+{
+  "image_width": 293,
+  "image_height": 172,
+  "components": [
+    {
+      "type": "user",
+      "label": "User",
+      "bbox": [
+        10,
+        67,
+        60,
+        142
+      ],
+      "confidence": 0.83
+    },
+    {
+      "type": "external_system",
+      "label": "System",
+      "bbox": [
+        62,
+        19,
+        283,
+        151
+      ],
+      "confidence": 0.62
+    }
+  ]
+}

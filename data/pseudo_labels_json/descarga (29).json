@@ -1,0 +1,50 @@
+{
+  "image_width": 246,
+  "image_height": 204,
+  "components": [
+    {
+      "type": "user",
+      "label": "Student",
+      "bbox": [
+        23,
+        22,
+        43,
+        42
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [
+        23,
+        169,
+        43,
+        189
+      ],
+      "confidence": 0.85
+    },
+    {
+      "type": "service",
+      "label": "System",
+      "bbox": [
+        112,
+        13,
+        167,
+        201
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Program Coordinator",
+      "bbox": [
+        171,
+        13,
+        245,
+        201
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

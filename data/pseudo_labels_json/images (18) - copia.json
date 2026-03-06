@@ -1,0 +1,39 @@
+{
+  "image_width": 300,
+  "image_height": 168,
+  "components": [
+    {
+      "type": "user",
+      "label": "Credit Manager",
+      "bbox": [
+        10,
+        50,
+        55,
+        98
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "user",
+      "label": "Teller2Customer",
+      "bbox": [
+        244,
+        34,
+        292,
+        82
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "user",
+      "label": "Teller",
+      "bbox": [
+        8,
+        0,
+        44,
+        28
+      ],
+      "confidence": 0.48
+    }
+  ]
+}

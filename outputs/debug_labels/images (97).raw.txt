@@ -1,0 +1,36 @@
+{
+  "image_width": 253,
+  "image_height": 199,
+  "components": [
+    {
+      "type": "user",
+      "label": "User",
+      "bbox": [30, 43, 45, 59],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Habit Tracker App",
+      "bbox": [79, 42, 95, 57],
+      "confidence": 0.72
+    },
+    {
+      "type": "database",
+      "label": "Data store",
+      "bbox": [138, 42, 154, 57],
+      "confidence": 0.6
+    },
+    {
+      "type": "auth",
+      "label": "Authentication Service",
+      "bbox": [186, 42, 202, 57],
+      "confidence": 0.74
+    },
+    {
+      "type": "user",
+      "label": "Coach: Person",
+      "bbox": [234, 41, 249, 58],
+      "confidence": 0.55
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "image_width": 255,
+  "image_height": 198,
+  "components": [
+    {
+      "type": "service",
+      "label": "Alarma",
+      "bbox": [77, 73, 113, 84],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Alarma",
+      "bbox": [157, 73, 193, 84],
+      "confidence": 0.62
+    }
+  ]
+}

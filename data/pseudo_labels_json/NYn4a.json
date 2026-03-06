@@ -1,0 +1,39 @@
+{
+  "image_width": 1240,
+  "image_height": 753,
+  "components": [
+    {
+      "type": "user",
+      "label": "Receptionist",
+      "bbox": [
+        17,
+        33,
+        78,
+        176
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "Vet",
+      "bbox": [
+        2,
+        248,
+        76,
+        400
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "Nurse",
+      "bbox": [
+        10,
+        541,
+        79,
+        694
+      ],
+      "confidence": 0.9
+    }
+  ]
+}

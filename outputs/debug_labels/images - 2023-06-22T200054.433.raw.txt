@@ -1,0 +1,60 @@
+{
+  "image_width": 273,
+  "image_height": 185,
+  "components": [
+    {
+      "type": "client",
+      "label": "",
+      "bbox": [15, 36, 81, 92],
+      "confidence": 0.42
+    },
+    {
+      "type": "api_gateway",
+      "label": "",
+      "bbox": [89, 36, 162, 60],
+      "confidence": 0.41
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [98, 73, 151, 96],
+      "confidence": 0.36
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [98, 108, 151, 131],
+      "confidence": 0.34
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [112, 139, 138, 163],
+      "confidence": 0.28
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [187, 32, 263, 162],
+      "confidence": 0.46
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [205, 52, 247, 73],
+      "confidence": 0.3
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [205, 84, 247, 105],
+      "confidence": 0.29
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [205, 116, 247, 137],
+      "confidence": 0.28
+    }
+  ]
+}

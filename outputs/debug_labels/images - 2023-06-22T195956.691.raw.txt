@@ -1,0 +1,36 @@
+{
+  "image_width": 237,
+  "image_height": 213,
+  "components": [
+    {
+      "type": "client",
+      "label": "Any Client",
+      "bbox": [81, 4, 160, 71],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Windows 2000 Server",
+      "bbox": [3, 92, 115, 208],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Windows 2000 Server",
+      "bbox": [127, 92, 235, 208],
+      "confidence": 0.7
+    },
+    {
+      "type": "database",
+      "label": "Database",
+      "bbox": [1, 156, 35, 206],
+      "confidence": 0.78
+    },
+    {
+      "type": "database",
+      "label": "Database",
+      "bbox": [127, 156, 162, 206],
+      "confidence": 0.78
+    }
+  ]
+}

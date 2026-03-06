@@ -1,0 +1,36 @@
+{
+  "image_width": 198,
+  "image_height": 254,
+  "components": [
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [21, 0, 61, 14],
+      "confidence": 0.32
+    },
+    {
+      "type": "service",
+      "label": "user-level access-compartment ULC",
+      "bbox": [48, 70, 152, 92],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "partition-compartment ULC-capability tokens (holds access-compartment ULC)",
+      "bbox": [33, 101, 165, 132],
+      "confidence": 0.68
+    },
+    {
+      "type": "service",
+      "label": "pre-empt-compartment memory (move to higher compatible VA when safe; compatibility)",
+      "bbox": [24, 140, 174, 172],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "PG assign compatible VA; go to partition-compartment ULC",
+      "bbox": [33, 180, 163, 210],
+      "confidence": 0.55
+    }
+  ]
+}

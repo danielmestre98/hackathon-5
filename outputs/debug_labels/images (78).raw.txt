@@ -1,0 +1,36 @@
+{
+  "image_width": 258,
+  "image_height": 195,
+  "components": [
+    {
+      "type": "user",
+      "label": "Vendor",
+      "bbox": [8, 66, 35, 133],
+      "confidence": 0.6
+    },
+    {
+      "type": "user",
+      "label": "Seller of Computer",
+      "bbox": [8, 130, 36, 190],
+      "confidence": 0.55
+    },
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [223, 67, 250, 134],
+      "confidence": 0.6
+    },
+    {
+      "type": "user",
+      "label": "Customer of Computer",
+      "bbox": [221, 131, 250, 190],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "eBook order",
+      "bbox": [121, 93, 142, 113],
+      "confidence": 0.45
+    }
+  ]
+}

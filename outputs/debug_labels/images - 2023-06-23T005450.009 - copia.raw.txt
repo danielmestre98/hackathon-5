@@ -1,0 +1,30 @@
+{
+  "image_width": 314,
+  "image_height": 161,
+  "components": [
+    {
+      "type": "service",
+      "label": "Bank",
+      "bbox": [5, 18, 57, 38],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "/accountNumber",
+      "bbox": [73, 18, 148, 38],
+      "confidence": 0.45
+    },
+    {
+      "type": "service",
+      "label": ": CheckingAccount",
+      "bbox": [156, 18, 242, 38],
+      "confidence": 0.5
+    },
+    {
+      "type": "service",
+      "label": ": Real object",
+      "bbox": [252, 18, 308, 38],
+      "confidence": 0.4
+    }
+  ]
+}

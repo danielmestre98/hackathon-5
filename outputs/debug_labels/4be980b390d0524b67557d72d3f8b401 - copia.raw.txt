@@ -1,0 +1,36 @@
+{
+  "image_width": 736,
+  "image_height": 650,
+  "components": [
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [26, 268, 98, 410],
+      "confidence": 0.92
+    },
+    {
+      "type": "external_system",
+      "label": "<<service>> Authentication",
+      "bbox": [604, 14, 707, 165],
+      "confidence": 0.88
+    },
+    {
+      "type": "external_system",
+      "label": "Identity Provider",
+      "bbox": [616, 159, 694, 312],
+      "confidence": 0.9
+    },
+    {
+      "type": "external_system",
+      "label": "Credit Payment Service",
+      "bbox": [597, 314, 707, 472],
+      "confidence": 0.9
+    },
+    {
+      "type": "external_system",
+      "label": "PayPal",
+      "bbox": [606, 473, 709, 629],
+      "confidence": 0.9
+    }
+  ]
+}

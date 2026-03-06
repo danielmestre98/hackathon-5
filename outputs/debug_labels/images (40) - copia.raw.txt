@@ -1,0 +1,36 @@
+{
+  "image_width": 128,
+  "image_height": 128,
+  "components": [
+    {
+      "type": "user",
+      "label": "Usu\u00e1rios",
+      "bbox": [5, 7, 55, 23],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "Aplicativo",
+      "bbox": [9, 25, 56, 41],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Sistema",
+      "bbox": [13, 42, 55, 57],
+      "confidence": 0.6
+    },
+    {
+      "type": "api_gateway",
+      "label": "API gateway",
+      "bbox": [17, 60, 57, 75],
+      "confidence": 0.63
+    },
+    {
+      "type": "service",
+      "label": "Servi\u00e7o web",
+      "bbox": [14, 78, 58, 94],
+      "confidence": 0.61
+    }
+  ]
+}

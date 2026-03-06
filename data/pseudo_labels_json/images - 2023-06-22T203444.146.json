@@ -1,0 +1,39 @@
+{
+  "image_width": 148,
+  "image_height": 340,
+  "components": [
+    {
+      "type": "service",
+      "label": "mosaik",
+      "bbox": [
+        8,
+        9,
+        120,
+        85
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "simpy",
+      "bbox": [
+        8,
+        122,
+        120,
+        205
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "external_system",
+      "label": "simpy.io",
+      "bbox": [
+        22,
+        226,
+        134,
+        309
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

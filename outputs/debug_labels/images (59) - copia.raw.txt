@@ -1,0 +1,36 @@
+{
+  "image_width": 215,
+  "image_height": 234,
+  "components": [
+    {
+      "type": "client",
+      "label": "Terminal Window",
+      "bbox": [16, 14, 86, 112],
+      "confidence": 0.62
+    },
+    {
+      "type": "auth",
+      "label": "authentication server",
+      "bbox": [18, 145, 85, 173],
+      "confidence": 0.7
+    },
+    {
+      "type": "database",
+      "label": "Database",
+      "bbox": [20, 192, 78, 216],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "Application Server",
+      "bbox": [116, 16, 200, 109],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "Production",
+      "bbox": [119, 142, 198, 227],
+      "confidence": 0.6
+    }
+  ]
+}

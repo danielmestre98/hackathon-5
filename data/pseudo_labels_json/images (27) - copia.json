@@ -1,0 +1,39 @@
+{
+  "image_width": 221,
+  "image_height": 228,
+  "components": [
+    {
+      "type": "user",
+      "label": "AP Clerk",
+      "bbox": [
+        13,
+        84,
+        31,
+        111
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "external_system",
+      "label": "AP System",
+      "bbox": [
+        46,
+        18,
+        185,
+        205
+      ],
+      "confidence": 0.75
+    },
+    {
+      "type": "user",
+      "label": "Vendor",
+      "bbox": [
+        194,
+        149,
+        215,
+        227
+      ],
+      "confidence": 0.75
+    }
+  ]
+}

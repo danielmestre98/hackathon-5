@@ -1,0 +1,94 @@
+{
+  "image_width": 128,
+  "image_height": 128,
+  "components": [
+    {
+      "type": "api_gateway",
+      "label": "Web",
+      "bbox": [
+        31,
+        8,
+        60,
+        20
+      ],
+      "confidence": 0.34
+    },
+    {
+      "type": "service",
+      "label": "web api",
+      "bbox": [
+        49,
+        37,
+        80,
+        51
+      ],
+      "confidence": 0.32
+    },
+    {
+      "type": "service",
+      "label": "service",
+      "bbox": [
+        83,
+        38,
+        110,
+        51
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "AIMS",
+      "bbox": [
+        29,
+        65,
+        60,
+        79
+      ],
+      "confidence": 0.26
+    },
+    {
+      "type": "service",
+      "label": "service",
+      "bbox": [
+        83,
+        65,
+        111,
+        79
+      ],
+      "confidence": 0.24
+    },
+    {
+      "type": "service",
+      "label": "Security",
+      "bbox": [
+        57,
+        64,
+        85,
+        79
+      ],
+      "confidence": 0.22
+    },
+    {
+      "type": "service",
+      "label": "BPM",
+      "bbox": [
+        37,
+        99,
+        62,
+        111
+      ],
+      "confidence": 0.21
+    },
+    {
+      "type": "service",
+      "label": "service",
+      "bbox": [
+        67,
+        99,
+        90,
+        111
+      ],
+      "confidence": 0.2
+    }
+  ]
+}

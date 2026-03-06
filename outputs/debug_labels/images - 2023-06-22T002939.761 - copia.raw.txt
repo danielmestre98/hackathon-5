@@ -1,0 +1,42 @@
+{
+  "image_width": 259,
+  "image_height": 194,
+  "components": [
+    {
+      "type": "service",
+      "label": "Online Shopping System",
+      "bbox": [66, 30, 192, 165],
+      "confidence": 0.66
+    },
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [28, 57, 56, 103],
+      "confidence": 0.72
+    },
+    {
+      "type": "external_system",
+      "label": "Authentication Service",
+      "bbox": [211, 34, 244, 76],
+      "confidence": 0.74
+    },
+    {
+      "type": "external_system",
+      "label": "Identity Provider",
+      "bbox": [212, 73, 249, 113],
+      "confidence": 0.74
+    },
+    {
+      "type": "external_system",
+      "label": "Credit Payment Service",
+      "bbox": [209, 114, 244, 156],
+      "confidence": 0.73
+    },
+    {
+      "type": "external_system",
+      "label": "PayPal",
+      "bbox": [210, 145, 241, 186],
+      "confidence": 0.68
+    }
+  ]
+}

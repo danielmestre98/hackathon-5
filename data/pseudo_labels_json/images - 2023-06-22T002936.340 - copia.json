@@ -1,0 +1,94 @@
+{
+  "image_width": 207,
+  "image_height": 243,
+  "components": [
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [
+        4,
+        97,
+        41,
+        148
+      ],
+      "confidence": 0.88
+    },
+    {
+      "type": "user",
+      "label": "Cashier",
+      "bbox": [
+        164,
+        24,
+        197,
+        75
+      ],
+      "confidence": 0.86
+    },
+    {
+      "type": "user",
+      "label": "Bank manager",
+      "bbox": [
+        153,
+        173,
+        205,
+        233
+      ],
+      "confidence": 0.84
+    },
+    {
+      "type": "service",
+      "label": "Update balance",
+      "bbox": [
+        76,
+        2,
+        130,
+        39
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "service",
+      "label": "Deposit money",
+      "bbox": [
+        72,
+        41,
+        134,
+        81
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Withdraw money",
+      "bbox": [
+        68,
+        88,
+        138,
+        130
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Check balance",
+      "bbox": [
+        73,
+        133,
+        135,
+        171
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "Take out a loan",
+      "bbox": [
+        69,
+        178,
+        140,
+        220
+      ],
+      "confidence": 0.8
+    }
+  ]
+}

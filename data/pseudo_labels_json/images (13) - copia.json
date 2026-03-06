@@ -1,0 +1,72 @@
+{
+  "image_width": 302,
+  "image_height": 167,
+  "components": [
+    {
+      "type": "database",
+      "label": "Database",
+      "bbox": [
+        43,
+        85,
+        88,
+        107
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Search episode (Selenium)",
+      "bbox": [
+        141,
+        40,
+        201,
+        65
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Select episode and server provider",
+      "bbox": [
+        129,
+        101,
+        210,
+        129
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Client",
+      "bbox": [
+        242,
+        26,
+        282,
+        53
+      ],
+      "confidence": 0.5
+    },
+    {
+      "type": "service",
+      "label": "Get server provider URL",
+      "bbox": [
+        242,
+        66,
+        282,
+        95
+      ],
+      "confidence": 0.5
+    },
+    {
+      "type": "service",
+      "label": "Get stream URL",
+      "bbox": [
+        242,
+        113,
+        282,
+        142
+      ],
+      "confidence": 0.5
+    }
+  ]
+}

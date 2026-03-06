@@ -1,0 +1,60 @@
+{
+  "image_width": 173,
+  "image_height": 291,
+  "components": [
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [0, 1, 55, 47],
+      "confidence": 0.45
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [0, 55, 173, 194],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [12, 88, 74, 114],
+      "confidence": 0.42
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [12, 127, 73, 154],
+      "confidence": 0.42
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [12, 165, 71, 192],
+      "confidence": 0.4
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [117, 96, 164, 134],
+      "confidence": 0.45
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [0, 212, 173, 290],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [28, 241, 82, 268],
+      "confidence": 0.4
+    },
+    {
+      "type": "database",
+      "label": "",
+      "bbox": [104, 243, 164, 279],
+      "confidence": 0.45
+    }
+  ]
+}

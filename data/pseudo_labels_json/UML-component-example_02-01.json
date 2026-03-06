@@ -1,0 +1,50 @@
+{
+  "image_width": 1080,
+  "image_height": 464,
+  "components": [
+    {
+      "type": "service",
+      "label": "InstructionalVideoService",
+      "bbox": [
+        114,
+        136,
+        530,
+        304
+      ],
+      "confidence": 0.87
+    },
+    {
+      "type": "service",
+      "label": "Catalogue",
+      "bbox": [
+        647,
+        50,
+        1053,
+        154
+      ],
+      "confidence": 0.84
+    },
+    {
+      "type": "service",
+      "label": "MediaViewer",
+      "bbox": [
+        706,
+        206,
+        1072,
+        311
+      ],
+      "confidence": 0.85
+    },
+    {
+      "type": "service",
+      "label": "UserLibrary",
+      "bbox": [
+        723,
+        350,
+        1072,
+        453
+      ],
+      "confidence": 0.85
+    }
+  ]
+}

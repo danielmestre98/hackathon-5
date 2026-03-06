@@ -1,0 +1,94 @@
+{
+  "image_width": 629,
+  "image_height": 371,
+  "components": [
+    {
+      "type": "service",
+      "label": "GAL_TournamentSelector",
+      "bbox": [
+        0,
+        1,
+        199,
+        99
+      ],
+      "confidence": 0.86
+    },
+    {
+      "type": "service",
+      "label": "GAL_ElitistSelector",
+      "bbox": [
+        218,
+        1,
+        411,
+        99
+      ],
+      "confidence": 0.86
+    },
+    {
+      "type": "service",
+      "label": "GAL_ClassicRankingSelector",
+      "bbox": [
+        430,
+        1,
+        627,
+        99
+      ],
+      "confidence": 0.84
+    },
+    {
+      "type": "service",
+      "label": "GAL_NaturalSelector",
+      "bbox": [
+        3,
+        135,
+        196,
+        233
+      ],
+      "confidence": 0.86
+    },
+    {
+      "type": "service",
+      "label": "GAL_RankingSelector",
+      "bbox": [
+        218,
+        135,
+        411,
+        233
+      ],
+      "confidence": 0.86
+    },
+    {
+      "type": "service",
+      "label": "GAL_LinearRankingSelector",
+      "bbox": [
+        430,
+        135,
+        627,
+        233
+      ],
+      "confidence": 0.84
+    },
+    {
+      "type": "service",
+      "label": "GAL_RouletteSelector",
+      "bbox": [
+        0,
+        270,
+        199,
+        368
+      ],
+      "confidence": 0.86
+    },
+    {
+      "type": "service",
+      "label": "GAL_NonLinearRankingSelector",
+      "bbox": [
+        430,
+        270,
+        627,
+        368
+      ],
+      "confidence": 0.84
+    }
+  ]
+}

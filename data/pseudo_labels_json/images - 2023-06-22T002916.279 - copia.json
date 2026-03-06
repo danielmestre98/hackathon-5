@@ -1,0 +1,39 @@
+{
+  "image_width": 292,
+  "image_height": 173,
+  "components": [
+    {
+      "type": "user",
+      "label": "Food Critic",
+      "bbox": [
+        12,
+        49,
+        61,
+        128
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "user",
+      "label": "Chef",
+      "bbox": [
+        225,
+        45,
+        276,
+        128
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "service",
+      "label": "Restaurant (simplified)",
+      "bbox": [
+        103,
+        14,
+        202,
+        158
+      ],
+      "confidence": 0.55
+    }
+  ]
+}

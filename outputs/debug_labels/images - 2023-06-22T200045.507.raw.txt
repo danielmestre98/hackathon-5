@@ -1,0 +1,30 @@
+{
+  "image_width": 370,
+  "image_height": 136,
+  "components": [
+    {
+      "type": "user",
+      "label": "Canal do Cliente",
+      "bbox": [29, 81, 41, 107],
+      "confidence": 0.74
+    },
+    {
+      "type": "client",
+      "label": "Web Server",
+      "bbox": [69, 8, 154, 55],
+      "confidence": 0.71
+    },
+    {
+      "type": "api_gateway",
+      "label": "Bot Service",
+      "bbox": [141, 7, 250, 112],
+      "confidence": 0.63
+    },
+    {
+      "type": "database",
+      "label": "DB Server",
+      "bbox": [276, 23, 360, 78],
+      "confidence": 0.66
+    }
+  ]
+}

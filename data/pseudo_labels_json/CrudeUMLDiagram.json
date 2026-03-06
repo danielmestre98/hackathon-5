@@ -1,0 +1,72 @@
+{
+  "image_width": 652,
+  "image_height": 244,
+  "components": [
+    {
+      "type": "service",
+      "label": "Acount",
+      "bbox": [
+        0,
+        28,
+        136,
+        85
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "client",
+      "label": "CNPClient",
+      "bbox": [
+        208,
+        45,
+        308,
+        85
+      ],
+      "confidence": 0.85
+    },
+    {
+      "type": "service",
+      "label": "CNPServer",
+      "bbox": [
+        548,
+        45,
+        651,
+        85
+      ],
+      "confidence": 0.85
+    },
+    {
+      "type": "service",
+      "label": "Session",
+      "bbox": [
+        212,
+        133,
+        363,
+        190
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "user",
+      "label": "SessionUser",
+      "bbox": [
+        510,
+        120,
+        650,
+        175
+      ],
+      "confidence": 0.75
+    },
+    {
+      "type": "user",
+      "label": "SessionLeader",
+      "bbox": [
+        446,
+        195,
+        650,
+        242
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

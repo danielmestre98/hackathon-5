@@ -1,0 +1,12 @@
+{
+  "image_width": 179,
+  "image_height": 281,
+  "components": [
+    {
+      "type": "external_system",
+      "label": "Bank's network",
+      "bbox": [3, 176, 60, 193],
+      "confidence": 0.6
+    }
+  ]
+}

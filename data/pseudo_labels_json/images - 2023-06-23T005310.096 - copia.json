@@ -1,0 +1,61 @@
+{
+  "image_width": 214,
+  "image_height": 236,
+  "components": [
+    {
+      "type": "user",
+      "label": "A/C",
+      "bbox": [
+        17,
+        74,
+        41,
+        111
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "ECU A",
+      "bbox": [
+        67,
+        76,
+        104,
+        85
+      ],
+      "confidence": 0.66
+    },
+    {
+      "type": "service",
+      "label": "ECU B",
+      "bbox": [
+        134,
+        75,
+        172,
+        85
+      ],
+      "confidence": 0.65
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        174,
+        97,
+        212,
+        130
+      ],
+      "confidence": 0.38
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        132,
+        150,
+        212,
+        196
+      ],
+      "confidence": 0.42
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "image_width": 239,
+  "image_height": 211,
+  "components": [
+    {
+      "type": "service",
+      "label": "Balance",
+      "bbox": [11, 71, 59, 106],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Card Payment",
+      "bbox": [53, 96, 100, 137],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "ATM Ping",
+      "bbox": [94, 125, 141, 159],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Issuer",
+      "bbox": [85, 32, 132, 65],
+      "confidence": 0.73
+    },
+    {
+      "type": "service",
+      "label": "Payment\nHUB",
+      "bbox": [97, 153, 144, 199],
+      "confidence": 0.71
+    },
+    {
+      "type": "api_gateway",
+      "label": "Gateway",
+      "bbox": [169, 19, 214, 54],
+      "confidence": 0.64
+    },
+    {
+      "type": "client",
+      "label": "Client",
+      "bbox": [170, 79, 214, 115],
+      "confidence": 0.72
+    },
+    {
+      "type": "queue",
+      "label": "",
+      "bbox": [126, 44, 135, 53],
+      "confidence": 0.52
+    },
+    {
+      "type": "queue",
+      "label": "",
+      "bbox": [137, 70, 146, 79],
+      "confidence": 0.5
+    },
+    {
+      "type": "queue",
+      "label": "",
+      "bbox": [115, 22, 124, 31],
+      "confidence": 0.48
+    },
+    {
+      "type": "queue",
+      "label": "",
+      "bbox": [47, 17, 56, 26],
+      "confidence": 0.45
+    },
+    {
+      "type": "queue",
+      "label": "",
+      "bbox": [32, 39, 41, 48],
+      "confidence": 0.46
+    },
+    {
+      "type": "queue",
+      "label": "",
+      "bbox": [73, 180, 82, 189],
+      "confidence": 0.56
+    },
+    {
+      "type": "queue",
+      "label": "",
+      "bbox": [119, 99, 128, 108],
+      "confidence": 0.56
+    }
+  ]
+}

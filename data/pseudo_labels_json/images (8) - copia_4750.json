@@ -1,0 +1,116 @@
+{
+  "image_width": 243,
+  "image_height": 208,
+  "components": [
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [
+        4,
+        39,
+        31,
+        58
+      ],
+      "confidence": 0.65
+    },
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [
+        4,
+        72,
+        31,
+        91
+      ],
+      "confidence": 0.65
+    },
+    {
+      "type": "user",
+      "label": "Manager",
+      "bbox": [
+        4,
+        104,
+        31,
+        123
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "user",
+      "label": "System Administrator",
+      "bbox": [
+        4,
+        171,
+        31,
+        190
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "NextGen POS",
+      "bbox": [
+        52,
+        18,
+        155,
+        192
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        176,
+        45,
+        237,
+        63
+      ],
+      "confidence": 0.35
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        176,
+        64,
+        237,
+        82
+      ],
+      "confidence": 0.35
+    },
+    {
+      "type": "external_system",
+      "label": "Tax Calculator",
+      "bbox": [
+        176,
+        84,
+        237,
+        102
+      ],
+      "confidence": 0.45
+    },
+    {
+      "type": "external_system",
+      "label": "Accounting System",
+      "bbox": [
+        176,
+        104,
+        237,
+        122
+      ],
+      "confidence": 0.45
+    },
+    {
+      "type": "external_system",
+      "label": "HR System",
+      "bbox": [
+        176,
+        124,
+        237,
+        142
+      ],
+      "confidence": 0.45
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "image_width": 214,
+  "image_height": 235,
+  "components": [
+    {
+      "type": "user",
+      "label": "User",
+      "bbox": [97, 28, 117, 64],
+      "confidence": 0.85
+    }
+  ]
+}

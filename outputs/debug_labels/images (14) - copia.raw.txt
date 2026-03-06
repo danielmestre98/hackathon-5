@@ -1,0 +1,42 @@
+{
+  "image_width": 276,
+  "image_height": 183,
+  "components": [
+    {
+      "type": "database",
+      "label": "Database",
+      "bbox": [16, 57, 55, 86],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Book",
+      "bbox": [126, 49, 172, 78],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Search",
+      "bbox": [106, 117, 151, 143],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Collection Arrangement",
+      "bbox": [146, 82, 202, 120],
+      "confidence": 0.55
+    },
+    {
+      "type": "user",
+      "label": "Member",
+      "bbox": [236, 84, 270, 114],
+      "confidence": 0.6
+    },
+    {
+      "type": "storage",
+      "label": "",
+      "bbox": [169, 125, 187, 150],
+      "confidence": 0.35
+    }
+  ]
+}

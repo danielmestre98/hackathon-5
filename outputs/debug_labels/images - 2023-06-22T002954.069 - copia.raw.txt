@@ -1,0 +1,36 @@
+{
+  "image_width": 251,
+  "image_height": 201,
+  "components": [
+    {
+      "type": "user",
+      "label": "Student",
+      "bbox": [9, 77, 32, 129],
+      "confidence": 0.72
+    },
+    {
+      "type": "external_system",
+      "label": "Course Registration System",
+      "bbox": [67, 15, 201, 188],
+      "confidence": 0.74
+    },
+    {
+      "type": "user",
+      "label": "Professor",
+      "bbox": [218, 30, 242, 80],
+      "confidence": 0.7
+    },
+    {
+      "type": "user",
+      "label": "Billing System",
+      "bbox": [219, 86, 242, 134],
+      "confidence": 0.6
+    },
+    {
+      "type": "user",
+      "label": "Registrar",
+      "bbox": [218, 141, 242, 191],
+      "confidence": 0.7
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "image_width": 246,
+  "image_height": 205,
+  "components": [
+    {
+      "type": "user",
+      "label": "Web User",
+      "bbox": [
+        22,
+        84,
+        67,
+        100
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "client",
+      "label": "Web Browser",
+      "bbox": [
+        94,
+        84,
+        149,
+        100
+      ],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "Web Server",
+      "bbox": [
+        179,
+        84,
+        226,
+        100
+      ],
+      "confidence": 0.73
+    },
+    {
+      "type": "service",
+      "label": "Verify Login",
+      "bbox": [
+        207,
+        121,
+        240,
+        148
+      ],
+      "confidence": 0.62
+    }
+  ]
+}

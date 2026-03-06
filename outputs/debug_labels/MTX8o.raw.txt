@@ -1,0 +1,24 @@
+{
+  "image_width": 983,
+  "image_height": 413,
+  "components": [
+    {
+      "type": "client",
+      "label": "UserClient / Browser",
+      "bbox": [16, 166, 247, 374],
+      "confidence": 0.82
+    },
+    {
+      "type": "service",
+      "label": "WebServer {NodeJS}",
+      "bbox": [355, 88, 624, 400],
+      "confidence": 0.86
+    },
+    {
+      "type": "database",
+      "label": "Mongo DB",
+      "bbox": [710, 133, 925, 301],
+      "confidence": 0.9
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "image_width": 237,
+  "image_height": 212,
+  "components": [
+    {
+      "type": "user",
+      "label": "User",
+      "bbox": [19, 20, 45, 68],
+      "confidence": 0.86
+    },
+    {
+      "type": "client",
+      "label": "Workstation",
+      "bbox": [68, 6, 167, 60],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "Web Server",
+      "bbox": [100, 96, 231, 176],
+      "confidence": 0.74
+    },
+    {
+      "type": "database",
+      "label": "Database Server",
+      "bbox": [2, 96, 79, 192],
+      "confidence": 0.74
+    },
+    {
+      "type": "database",
+      "label": "MySQL database",
+      "bbox": [12, 140, 60, 182],
+      "confidence": 0.77
+    },
+    {
+      "type": "storage",
+      "label": "Log file",
+      "bbox": [174, 136, 222, 170],
+      "confidence": 0.63
+    }
+  ]
+}

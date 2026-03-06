@@ -1,0 +1,54 @@
+{
+  "image_width": 222,
+  "image_height": 227,
+  "components": [
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [105, 0, 119, 14],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Check account",
+      "bbox": [81, 23, 141, 47],
+      "confidence": 0.76
+    },
+    {
+      "type": "service",
+      "label": "Withdrawal",
+      "bbox": [50, 86, 97, 111],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Deposit",
+      "bbox": [160, 86, 204, 111],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Withdraw not allowed",
+      "bbox": [10, 164, 61, 200],
+      "confidence": 0.67
+    },
+    {
+      "type": "service",
+      "label": "Withdraw amount",
+      "bbox": [84, 173, 139, 200],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Update account balance",
+      "bbox": [159, 173, 211, 200],
+      "confidence": 0.69
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [196, 207, 212, 223],
+      "confidence": 0.5
+    }
+  ]
+}

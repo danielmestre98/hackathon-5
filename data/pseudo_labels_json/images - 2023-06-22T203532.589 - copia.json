@@ -1,0 +1,138 @@
+{
+  "image_width": 225,
+  "image_height": 225,
+  "components": [
+    {
+      "type": "service",
+      "label": "System Security",
+      "bbox": [
+        19,
+        40,
+        114,
+        171
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "client",
+      "label": "User Admin",
+      "bbox": [
+        19,
+        67,
+        63,
+        93
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Login System",
+      "bbox": [
+        69,
+        63,
+        106,
+        94
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Accounts Management",
+      "bbox": [
+        71,
+        101,
+        113,
+        131
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "database",
+      "label": "System Database",
+      "bbox": [
+        69,
+        136,
+        113,
+        163
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "external_system",
+      "label": "School Registrar",
+      "bbox": [
+        19,
+        130,
+        63,
+        162
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Enrollment Processing",
+      "bbox": [
+        124,
+        40,
+        188,
+        171
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Initial Registration",
+      "bbox": [
+        135,
+        63,
+        179,
+        87
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Document Compliance",
+      "bbox": [
+        135,
+        95,
+        179,
+        118
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Student Evaluation",
+      "bbox": [
+        135,
+        127,
+        179,
+        149
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Enrollment Confirmation",
+      "bbox": [
+        135,
+        154,
+        179,
+        170
+      ],
+      "confidence": 0.5
+    },
+    {
+      "type": "user",
+      "label": "Enrollee",
+      "bbox": [
+        194,
+        79,
+        217,
+        150
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

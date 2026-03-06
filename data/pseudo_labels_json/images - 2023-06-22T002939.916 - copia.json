@@ -1,0 +1,39 @@
+{
+  "image_width": 259,
+  "image_height": 194,
+  "components": [
+    {
+      "type": "user",
+      "label": "System Manager",
+      "bbox": [
+        16,
+        56,
+        46,
+        95
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "user",
+      "label": "Author",
+      "bbox": [
+        118,
+        19,
+        144,
+        59
+      ],
+      "confidence": 0.75
+    },
+    {
+      "type": "user",
+      "label": "user",
+      "bbox": [
+        167,
+        149,
+        189,
+        189
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

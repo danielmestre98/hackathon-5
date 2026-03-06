@@ -1,0 +1,83 @@
+{
+  "image_width": 364,
+  "image_height": 138,
+  "components": [
+    {
+      "type": "user",
+      "label": "Start",
+      "bbox": [
+        12,
+        34,
+        25,
+        47
+      ],
+      "confidence": 0.65
+    },
+    {
+      "type": "user",
+      "label": "Finished",
+      "bbox": [
+        333,
+        41,
+        346,
+        54
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Scan item",
+      "bbox": [
+        69,
+        23,
+        130,
+        58
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Process Payment",
+      "bbox": [
+        204,
+        23,
+        275,
+        58
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Register company details",
+      "bbox": [
+        116,
+        86,
+        185,
+        123
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Customer management system",
+      "bbox": [
+        200,
+        87,
+        279,
+        123
+      ],
+      "confidence": 0.52
+    },
+    {
+      "type": "service",
+      "label": "Print invoice",
+      "bbox": [
+        292,
+        86,
+        351,
+        123
+      ],
+      "confidence": 0.58
+    }
+  ]
+}

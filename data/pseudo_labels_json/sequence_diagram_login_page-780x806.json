@@ -1,0 +1,61 @@
+{
+  "image_width": 780,
+  "image_height": 806,
+  "components": [
+    {
+      "type": "user",
+      "label": "User",
+      "bbox": [
+        49,
+        52,
+        121,
+        129
+      ],
+      "confidence": 0.88
+    },
+    {
+      "type": "client",
+      "label": "Login Page",
+      "bbox": [
+        185,
+        51,
+        258,
+        129
+      ],
+      "confidence": 0.83
+    },
+    {
+      "type": "service",
+      "label": "Login Checker",
+      "bbox": [
+        341,
+        51,
+        415,
+        128
+      ],
+      "confidence": 0.84
+    },
+    {
+      "type": "client",
+      "label": "Main Page",
+      "bbox": [
+        502,
+        51,
+        574,
+        129
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "client",
+      "label": "Login Failure Page",
+      "bbox": [
+        658,
+        51,
+        731,
+        129
+      ],
+      "confidence": 0.78
+    }
+  ]
+}

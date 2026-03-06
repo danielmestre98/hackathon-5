@@ -1,0 +1,61 @@
+{
+  "image_width": 1330,
+  "image_height": 700,
+  "components": [
+    {
+      "type": "storage",
+      "label": "ShdMem_Interface.h",
+      "bbox": [
+        16,
+        240,
+        377,
+        650
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "PWM_Daemon.c",
+      "bbox": [
+        531,
+        341,
+        802,
+        447
+      ],
+      "confidence": 0.85
+    },
+    {
+      "type": "service",
+      "label": "Cmd_Processor.c",
+      "bbox": [
+        904,
+        19,
+        1232,
+        138
+      ],
+      "confidence": 0.8
+    },
+    {
+      "type": "external_system",
+      "label": "Serial.c",
+      "bbox": [
+        915,
+        387,
+        1239,
+        442
+      ],
+      "confidence": 0.65
+    },
+    {
+      "type": "service",
+      "label": "JSON Parser",
+      "bbox": [
+        598,
+        606,
+        755,
+        699
+      ],
+      "confidence": 0.75
+    }
+  ]
+}

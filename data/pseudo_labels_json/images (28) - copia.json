@@ -1,0 +1,39 @@
+{
+  "image_width": 288,
+  "image_height": 175,
+  "components": [
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [
+        9,
+        21,
+        28,
+        55
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [
+        9,
+        81,
+        28,
+        114
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [
+        9,
+        140,
+        28,
+        173
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

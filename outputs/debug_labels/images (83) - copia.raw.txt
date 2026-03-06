@@ -1,0 +1,48 @@
+{
+  "image_width": 319,
+  "image_height": 158,
+  "components": [
+    {
+      "type": "external_system",
+      "label": "OnlineServices",
+      "bbox": [0, 66, 36, 99],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "AccountManagement",
+      "bbox": [49, 8, 311, 143],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Account",
+      "bbox": [85, 33, 153, 62],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "History",
+      "bbox": [195, 33, 263, 62],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "Online Service",
+      "bbox": [79, 93, 166, 124],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Transaction",
+      "bbox": [187, 78, 280, 110],
+      "confidence": 0.73
+    },
+    {
+      "type": "external_system",
+      "label": "VerificationService",
+      "bbox": [288, 76, 319, 111],
+      "confidence": 0.67
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "image_width": 204,
+  "image_height": 247,
+  "components": [
+    {
+      "type": "service",
+      "label": "Business Process",
+      "bbox": [1, 1, 105, 245],
+      "confidence": 0.54
+    },
+    {
+      "type": "service",
+      "label": "Step 1",
+      "bbox": [25, 29, 81, 79],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Step 2",
+      "bbox": [25, 102, 81, 141],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Step 3",
+      "bbox": [25, 169, 81, 209],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "Provider 1",
+      "bbox": [115, 15, 202, 68],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Provider 2",
+      "bbox": [115, 77, 202, 130],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Provider 3",
+      "bbox": [115, 139, 202, 192],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Provider 4",
+      "bbox": [115, 201, 202, 244],
+      "confidence": 0.55
+    }
+  ]
+}

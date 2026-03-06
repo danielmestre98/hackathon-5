@@ -1,0 +1,39 @@
+{
+  "image_width": 200,
+  "image_height": 252,
+  "components": [
+    {
+      "type": "service",
+      "label": "open mail",
+      "bbox": [
+        73,
+        31,
+        128,
+        64
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "read mail",
+      "bbox": [
+        26,
+        117,
+        79,
+        151
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "delete mail",
+      "bbox": [
+        118,
+        117,
+        173,
+        151
+      ],
+      "confidence": 0.55
+    }
+  ]
+}

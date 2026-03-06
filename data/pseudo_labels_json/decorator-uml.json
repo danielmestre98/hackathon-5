@@ -1,0 +1,39 @@
+{
+  "image_width": 869,
+  "image_height": 518,
+  "components": [
+    {
+      "type": "client",
+      "label": "Client",
+      "bbox": [
+        72,
+        314,
+        203,
+        402
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "Component",
+      "bbox": [
+        309,
+        310,
+        469,
+        402
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Decorator",
+      "bbox": [
+        478,
+        282,
+        822,
+        426
+      ],
+      "confidence": 0.55
+    }
+  ]
+}

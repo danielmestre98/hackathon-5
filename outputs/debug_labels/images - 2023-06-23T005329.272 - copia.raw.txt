@@ -1,0 +1,24 @@
+{
+  "image_width": 192,
+  "image_height": 252,
+  "components": [
+    {
+      "type": "user",
+      "label": "Actor",
+      "bbox": [8, 22, 26, 66],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "Object : Class",
+      "bbox": [41, 35, 118, 55],
+      "confidence": 0.42
+    },
+    {
+      "type": "service",
+      "label": "Object : Class",
+      "bbox": [122, 35, 189, 55],
+      "confidence": 0.42
+    }
+  ]
+}

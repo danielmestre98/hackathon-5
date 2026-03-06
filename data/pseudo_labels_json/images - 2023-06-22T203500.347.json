@@ -1,0 +1,61 @@
+{
+  "image_width": 264,
+  "image_height": 191,
+  "components": [
+    {
+      "type": "database",
+      "label": "Hospital Management Database",
+      "bbox": [
+        207,
+        17,
+        243,
+        77
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Hospital Management System Local Server",
+      "bbox": [
+        84,
+        63,
+        178,
+        107
+      ],
+      "confidence": 0.73
+    },
+    {
+      "type": "service",
+      "label": "Utility",
+      "bbox": [
+        29,
+        125,
+        77,
+        171
+      ],
+      "confidence": 0.64
+    },
+    {
+      "type": "service",
+      "label": "User Interface",
+      "bbox": [
+        159,
+        127,
+        195,
+        173
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "database",
+      "label": "Equipment Database",
+      "bbox": [
+        12,
+        18,
+        37,
+        50
+      ],
+      "confidence": 0.55
+    }
+  ]
+}

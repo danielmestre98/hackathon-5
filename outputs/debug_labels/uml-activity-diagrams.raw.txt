@@ -1,0 +1,84 @@
+{
+  "image_width": 743,
+  "image_height": 635,
+  "components": [
+    {
+      "type": "external_system",
+      "label": "email",
+      "bbox": [57, 11, 220, 66],
+      "confidence": 0.78
+    },
+    {
+      "type": "external_system",
+      "label": "web form",
+      "bbox": [57, 102, 222, 157],
+      "confidence": 0.8
+    },
+    {
+      "type": "external_system",
+      "label": "incoming call",
+      "bbox": [56, 195, 222, 251],
+      "confidence": 0.8
+    },
+    {
+      "type": "queue",
+      "label": "support mailbox",
+      "bbox": [252, 10, 425, 67],
+      "confidence": 0.55
+    },
+    {
+      "type": "queue",
+      "label": "incoming call",
+      "bbox": [208, 275, 354, 333],
+      "confidence": 0.55
+    },
+    {
+      "type": "queue",
+      "label": "switchboard",
+      "bbox": [566, 306, 704, 360],
+      "confidence": 0.5
+    },
+    {
+      "type": "service",
+      "label": "create email",
+      "bbox": [233, 117, 396, 203],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "dispatch call",
+      "bbox": [235, 209, 399, 294],
+      "confidence": 0.75
+    },
+    {
+      "type": "service",
+      "label": "process call",
+      "bbox": [204, 402, 368, 488],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "analyze",
+      "bbox": [426, 403, 543, 478],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "close call",
+      "bbox": [575, 404, 699, 477],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "analyze",
+      "bbox": [403, 537, 520, 612],
+      "confidence": 0.75
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [17, 595, 33, 626],
+      "confidence": 0.4
+    }
+  ]
+}

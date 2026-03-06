@@ -1,0 +1,15 @@
+path: C:\Users\PC\Documents\hackathon\data
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: user
+  1: client
+  2: api_gateway
+  3: service
+  4: database
+  5: cache
+  6: queue
+  7: storage
+  8: auth
+  9: external_system

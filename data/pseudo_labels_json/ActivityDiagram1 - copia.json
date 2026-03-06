@@ -1,0 +1,39 @@
+{
+  "image_width": 486,
+  "image_height": 738,
+  "components": [
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [
+        52,
+        54,
+        163,
+        99
+      ],
+      "confidence": 0.66
+    },
+    {
+      "type": "client",
+      "label": "ATM Machine",
+      "bbox": [
+        186,
+        54,
+        295,
+        99
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "external_system",
+      "label": "Bank",
+      "bbox": [
+        319,
+        54,
+        376,
+        99
+      ],
+      "confidence": 0.62
+    }
+  ]
+}

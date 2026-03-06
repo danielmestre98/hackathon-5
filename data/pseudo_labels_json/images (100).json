@@ -1,0 +1,116 @@
+{
+  "image_width": 301,
+  "image_height": 168,
+  "components": [
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [
+        20,
+        24,
+        39,
+        55
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [
+        20,
+        84,
+        39,
+        115
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        124,
+        31,
+        176,
+        44
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        111,
+        67,
+        187,
+        80
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        178,
+        76,
+        229,
+        89
+      ],
+      "confidence": 0.5
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        179,
+        95,
+        230,
+        108
+      ],
+      "confidence": 0.5
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        123,
+        118,
+        175,
+        131
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        243,
+        12,
+        261,
+        42
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        243,
+        50,
+        261,
+        80
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        243,
+        122,
+        261,
+        152
+      ],
+      "confidence": 0.62
+    }
+  ]
+}

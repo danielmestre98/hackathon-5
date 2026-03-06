@@ -1,0 +1,39 @@
+{
+  "image_width": 203,
+  "image_height": 248,
+  "components": [
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [
+        22,
+        46,
+        33,
+        58
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "client",
+      "label": "System",
+      "bbox": [
+        75,
+        48,
+        86,
+        57
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "client",
+      "label": "Lawyer",
+      "bbox": [
+        133,
+        48,
+        145,
+        57
+      ],
+      "confidence": 0.55
+    }
+  ]
+}

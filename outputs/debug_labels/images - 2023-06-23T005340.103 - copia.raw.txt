@@ -1,0 +1,30 @@
+{
+  "image_width": 285,
+  "image_height": 177,
+  "components": [
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [29, 4, 55, 72],
+      "confidence": 0.86
+    },
+    {
+      "type": "user",
+      "label": "Customer",
+      "bbox": [29, 90, 55, 159],
+      "confidence": 0.86
+    },
+    {
+      "type": "external_system",
+      "label": "Bank",
+      "bbox": [187, 15, 270, 60],
+      "confidence": 0.9
+    },
+    {
+      "type": "external_system",
+      "label": "Bank",
+      "bbox": [187, 103, 270, 148],
+      "confidence": 0.9
+    }
+  ]
+}

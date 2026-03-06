@@ -1,0 +1,94 @@
+{
+  "image_width": 1104,
+  "image_height": 800,
+  "components": [
+    {
+      "type": "user",
+      "label": "Software Process Group",
+      "bbox": [
+        60,
+        80,
+        182,
+        232
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "Process Owner",
+      "bbox": [
+        85,
+        520,
+        190,
+        705
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "user",
+      "label": "User",
+      "bbox": [
+        970,
+        340,
+        1046,
+        538
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "service",
+      "label": "User Management Subsystem",
+      "bbox": [
+        440,
+        40,
+        835,
+        765
+      ],
+      "confidence": 0.65
+    },
+    {
+      "type": "service",
+      "label": "Personalize Page",
+      "bbox": [
+        510,
+        135,
+        792,
+        255
+      ],
+      "confidence": 0.75
+    },
+    {
+      "type": "service",
+      "label": "Set member group",
+      "bbox": [
+        520,
+        330,
+        792,
+        450
+      ],
+      "confidence": 0.75
+    },
+    {
+      "type": "service",
+      "label": "Set Asset Protection",
+      "bbox": [
+        570,
+        525,
+        820,
+        638
+      ],
+      "confidence": 0.75
+    },
+    {
+      "type": "service",
+      "label": "Change Process Owner",
+      "bbox": [
+        550,
+        660,
+        802,
+        770
+      ],
+      "confidence": 0.75
+    }
+  ]
+}

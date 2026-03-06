@@ -1,0 +1,66 @@
+{
+  "image_width": 269,
+  "image_height": 187,
+  "components": [
+    {
+      "type": "service",
+      "label": "Orchestration",
+      "bbox": [29, 27, 81, 41],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "integrator",
+      "bbox": [133, 44, 166, 59],
+      "confidence": 0.5
+    },
+    {
+      "type": "service",
+      "label": "create passenger",
+      "bbox": [144, 76, 201, 89],
+      "confidence": 0.45
+    },
+    {
+      "type": "service",
+      "label": "travel manager",
+      "bbox": [140, 101, 189, 115],
+      "confidence": 0.5
+    },
+    {
+      "type": "service",
+      "label": "Control Manager",
+      "bbox": [170, 44, 222, 59],
+      "confidence": 0.45
+    },
+    {
+      "type": "service",
+      "label": "Guard",
+      "bbox": [216, 78, 246, 92],
+      "confidence": 0.4
+    },
+    {
+      "type": "service",
+      "label": "Control Node",
+      "bbox": [201, 44, 246, 59],
+      "confidence": 0.4
+    },
+    {
+      "type": "service",
+      "label": "fork node",
+      "bbox": [44, 101, 90, 116],
+      "confidence": 0.35
+    },
+    {
+      "type": "service",
+      "label": "Take Search Bus",
+      "bbox": [20, 132, 95, 154],
+      "confidence": 0.35
+    },
+    {
+      "type": "service",
+      "label": "Take Train",
+      "bbox": [48, 162, 83, 176],
+      "confidence": 0.35
+    }
+  ]
+}

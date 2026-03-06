@@ -1,0 +1,28 @@
+{
+  "image_width": 200,
+  "image_height": 201,
+  "components": [
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        101,
+        9,
+        116,
+        22
+      ],
+      "confidence": 0.35
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        153,
+        9,
+        168,
+        22
+      ],
+      "confidence": 0.35
+    }
+  ]
+}

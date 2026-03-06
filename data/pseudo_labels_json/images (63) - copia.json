@@ -1,0 +1,116 @@
+{
+  "image_width": 276,
+  "image_height": 183,
+  "components": [
+    {
+      "type": "user",
+      "label": "Sales Staff",
+      "bbox": [
+        10,
+        57,
+        42,
+        119
+      ],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Create Accounts",
+      "bbox": [
+        84,
+        31,
+        134,
+        48
+      ],
+      "confidence": 0.45
+    },
+    {
+      "type": "service",
+      "label": "Update Profile",
+      "bbox": [
+        84,
+        52,
+        135,
+        69
+      ],
+      "confidence": 0.45
+    },
+    {
+      "type": "service",
+      "label": "Reports",
+      "bbox": [
+        120,
+        74,
+        150,
+        90
+      ],
+      "confidence": 0.4
+    },
+    {
+      "type": "service",
+      "label": "Accounts",
+      "bbox": [
+        86,
+        94,
+        136,
+        111
+      ],
+      "confidence": 0.4
+    },
+    {
+      "type": "service",
+      "label": "Pre-Process",
+      "bbox": [
+        84,
+        115,
+        134,
+        132
+      ],
+      "confidence": 0.35
+    },
+    {
+      "type": "service",
+      "label": "In Website",
+      "bbox": [
+        85,
+        137,
+        135,
+        154
+      ],
+      "confidence": 0.35
+    },
+    {
+      "type": "service",
+      "label": "Customer Inquiries",
+      "bbox": [
+        161,
+        91,
+        212,
+        108
+      ],
+      "confidence": 0.35
+    },
+    {
+      "type": "service",
+      "label": "Inquiries",
+      "bbox": [
+        161,
+        112,
+        212,
+        129
+      ],
+      "confidence": 0.3
+    },
+    {
+      "type": "external_system",
+      "label": "Test Center",
+      "bbox": [
+        226,
+        107,
+        263,
+        125
+      ],
+      "confidence": 0.35
+    }
+  ]
+}

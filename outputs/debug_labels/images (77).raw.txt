@@ -1,0 +1,36 @@
+{
+  "image_width": 261,
+  "image_height": 193,
+  "components": [
+    {
+      "type": "user",
+      "label": "Family",
+      "bbox": [10, 45, 41, 69],
+      "confidence": 0.62
+    },
+    {
+      "type": "service",
+      "label": "UserManager",
+      "bbox": [60, 64, 100, 75],
+      "confidence": 0.56
+    },
+    {
+      "type": "service",
+      "label": "RegistrationManager",
+      "bbox": [112, 64, 161, 75],
+      "confidence": 0.5
+    },
+    {
+      "type": "database",
+      "label": "DBMS",
+      "bbox": [172, 63, 196, 76],
+      "confidence": 0.55
+    },
+    {
+      "type": "external_system",
+      "label": "UniqueCodeManager",
+      "bbox": [206, 64, 257, 75],
+      "confidence": 0.5
+    }
+  ]
+}

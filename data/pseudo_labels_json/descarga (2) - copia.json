@@ -1,0 +1,116 @@
+{
+  "image_width": 128,
+  "image_height": 128,
+  "components": [
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        32,
+        14,
+        60,
+        24
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        72,
+        14,
+        104,
+        24
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        34,
+        40,
+        58,
+        50
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        72,
+        39,
+        105,
+        50
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        32,
+        60,
+        60,
+        70
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        72,
+        60,
+        105,
+        70
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        32,
+        85,
+        60,
+        95
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        72,
+        85,
+        105,
+        95
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        30,
+        110,
+        62,
+        120
+      ],
+      "confidence": 0.28
+    },
+    {
+      "type": "service",
+      "label": "",
+      "bbox": [
+        72,
+        110,
+        105,
+        120
+      ],
+      "confidence": 0.28
+    }
+  ]
+}

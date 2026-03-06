@@ -1,0 +1,116 @@
+{
+  "image_width": 275,
+  "image_height": 183,
+  "components": [
+    {
+      "type": "user",
+      "label": "Atendente",
+      "bbox": [
+        9,
+        71,
+        29,
+        97
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Show Unprocessed Pop",
+      "bbox": [
+        91,
+        13,
+        137,
+        29
+      ],
+      "confidence": 0.64
+    },
+    {
+      "type": "service",
+      "label": "Show Login Pop",
+      "bbox": [
+        160,
+        37,
+        206,
+        53
+      ],
+      "confidence": 0.66
+    },
+    {
+      "type": "service",
+      "label": "Create User",
+      "bbox": [
+        229,
+        37,
+        269,
+        52
+      ],
+      "confidence": 0.69
+    },
+    {
+      "type": "service",
+      "label": "Show Primary Pop",
+      "bbox": [
+        86,
+        101,
+        132,
+        117
+      ],
+      "confidence": 0.63
+    },
+    {
+      "type": "auth",
+      "label": "Login Error",
+      "bbox": [
+        147,
+        74,
+        186,
+        90
+      ],
+      "confidence": 0.56
+    },
+    {
+      "type": "service",
+      "label": "Show Profile Agent",
+      "bbox": [
+        143,
+        152,
+        193,
+        168
+      ],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Show Create User Pop",
+      "bbox": [
+        209,
+        152,
+        270,
+        168
+      ],
+      "confidence": 0.58
+    },
+    {
+      "type": "external_system",
+      "label": "Show Catalog Fields",
+      "bbox": [
+        224,
+        63,
+        270,
+        79
+      ],
+      "confidence": 0.48
+    },
+    {
+      "type": "external_system",
+      "label": "Create Catalog",
+      "bbox": [
+        229,
+        99,
+        270,
+        115
+      ],
+      "confidence": 0.5
+    }
+  ]
+}

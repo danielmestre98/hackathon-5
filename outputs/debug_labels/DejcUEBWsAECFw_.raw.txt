@@ -1,0 +1,24 @@
+{
+  "image_width": 940,
+  "image_height": 399,
+  "components": [
+    {
+      "type": "service",
+      "label": "Account",
+      "bbox": [64, 48, 201, 144],
+      "confidence": 0.73
+    },
+    {
+      "type": "service",
+      "label": "Order",
+      "bbox": [325, 30, 639, 368],
+      "confidence": 0.78
+    },
+    {
+      "type": "service",
+      "label": "Product",
+      "bbox": [718, 136, 873, 237],
+      "confidence": 0.74
+    }
+  ]
+}

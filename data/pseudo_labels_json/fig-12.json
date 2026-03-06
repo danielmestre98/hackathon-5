@@ -1,0 +1,83 @@
+{
+  "image_width": 1707,
+  "image_height": 860,
+  "components": [
+    {
+      "type": "database",
+      "label": "Sales",
+      "bbox": [
+        279,
+        155,
+        599,
+        317
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "database",
+      "label": "Customers",
+      "bbox": [
+        923,
+        156,
+        1243,
+        316
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "database",
+      "label": "Employees",
+      "bbox": [
+        1293,
+        156,
+        1642,
+        316
+      ],
+      "confidence": 0.78
+    },
+    {
+      "type": "storage",
+      "label": "Disk1",
+      "bbox": [
+        0,
+        378,
+        399,
+        730
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "storage",
+      "label": "Disk2",
+      "bbox": [
+        461,
+        378,
+        861,
+        730
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "storage",
+      "label": "Disk1",
+      "bbox": [
+        881,
+        378,
+        1281,
+        730
+      ],
+      "confidence": 0.72
+    },
+    {
+      "type": "storage",
+      "label": "Disk1",
+      "bbox": [
+        1306,
+        378,
+        1706,
+        730
+      ],
+      "confidence": 0.72
+    }
+  ]
+}

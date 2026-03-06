@@ -1,0 +1,50 @@
+{
+  "image_width": 743,
+  "image_height": 481,
+  "components": [
+    {
+      "type": "user",
+      "label": "Actor",
+      "bbox": [
+        18,
+        28,
+        48,
+        86
+      ],
+      "confidence": 0.92
+    },
+    {
+      "type": "client",
+      "label": "ATM",
+      "bbox": [
+        229,
+        28,
+        265,
+        62
+      ],
+      "confidence": 0.9
+    },
+    {
+      "type": "service",
+      "label": "MoneyWithdrawService",
+      "bbox": [
+        334,
+        15,
+        490,
+        43
+      ],
+      "confidence": 0.91
+    },
+    {
+      "type": "external_system",
+      "label": "BankServer",
+      "bbox": [
+        665,
+        15,
+        737,
+        43
+      ],
+      "confidence": 0.9
+    }
+  ]
+}

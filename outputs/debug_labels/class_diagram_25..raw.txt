@@ -1,0 +1,18 @@
+{
+  "image_width": 1272,
+  "image_height": 1012,
+  "components": [
+    {
+      "type": "client",
+      "label": "Client",
+      "bbox": [60, 348, 442, 669],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Server",
+      "bbox": [855, 170, 1211, 340],
+      "confidence": 0.66
+    }
+  ]
+}

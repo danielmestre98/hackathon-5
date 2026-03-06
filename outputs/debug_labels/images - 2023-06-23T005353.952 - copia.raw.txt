@@ -1,0 +1,30 @@
+{
+  "image_width": 225,
+  "image_height": 225,
+  "components": [
+    {
+      "type": "user",
+      "label": "Student",
+      "bbox": [8, 41, 32, 73],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "Attendance Management System",
+      "bbox": [45, 35, 88, 62],
+      "confidence": 0.64
+    },
+    {
+      "type": "service",
+      "label": "Student Record",
+      "bbox": [101, 35, 144, 62],
+      "confidence": 0.6
+    },
+    {
+      "type": "service",
+      "label": "Attendance Reports",
+      "bbox": [157, 35, 199, 62],
+      "confidence": 0.6
+    }
+  ]
+}

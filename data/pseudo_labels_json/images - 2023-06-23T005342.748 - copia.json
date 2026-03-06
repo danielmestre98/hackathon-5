@@ -1,0 +1,61 @@
+{
+  "image_width": 323,
+  "image_height": 156,
+  "components": [
+    {
+      "type": "auth",
+      "label": "Administrator",
+      "bbox": [
+        9,
+        18,
+        50,
+        32
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "System",
+      "bbox": [
+        87,
+        18,
+        115,
+        32
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": "Admin Panel",
+      "bbox": [
+        151,
+        18,
+        190,
+        32
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "database",
+      "label": "Database",
+      "bbox": [
+        236,
+        18,
+        267,
+        32
+      ],
+      "confidence": 0.55
+    },
+    {
+      "type": "client",
+      "label": "Applicant",
+      "bbox": [
+        289,
+        18,
+        318,
+        32
+      ],
+      "confidence": 0.55
+    }
+  ]
+}

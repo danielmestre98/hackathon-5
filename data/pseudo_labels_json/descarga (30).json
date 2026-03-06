@@ -1,0 +1,39 @@
+{
+  "image_width": 254,
+  "image_height": 199,
+  "components": [
+    {
+      "type": "service",
+      "label": "Web Server",
+      "bbox": [
+        25,
+        70,
+        101,
+        126
+      ],
+      "confidence": 0.76
+    },
+    {
+      "type": "database",
+      "label": "Database Server",
+      "bbox": [
+        149,
+        22,
+        240,
+        73
+      ],
+      "confidence": 0.82
+    },
+    {
+      "type": "user",
+      "label": "User PC",
+      "bbox": [
+        152,
+        112,
+        239,
+        175
+      ],
+      "confidence": 0.74
+    }
+  ]
+}

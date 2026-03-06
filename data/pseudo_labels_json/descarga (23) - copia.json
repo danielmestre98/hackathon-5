@@ -1,0 +1,61 @@
+{
+  "image_width": 300,
+  "image_height": 168,
+  "components": [
+    {
+      "type": "user",
+      "label": "",
+      "bbox": [
+        33,
+        35,
+        46,
+        59
+      ],
+      "confidence": 0.62
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        97,
+        38,
+        112,
+        54
+      ],
+      "confidence": 0.4
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        162,
+        38,
+        177,
+        54
+      ],
+      "confidence": 0.4
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        229,
+        38,
+        244,
+        54
+      ],
+      "confidence": 0.4
+    },
+    {
+      "type": "external_system",
+      "label": "",
+      "bbox": [
+        281,
+        38,
+        295,
+        54
+      ],
+      "confidence": 0.4
+    }
+  ]
+}

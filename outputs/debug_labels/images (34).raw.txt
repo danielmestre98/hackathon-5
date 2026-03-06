@@ -1,0 +1,30 @@
+{
+  "image_width": 359,
+  "image_height": 140,
+  "components": [
+    {
+      "type": "service",
+      "label": "OrderServer",
+      "bbox": [15, 29, 150, 112],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": "FooBar",
+      "bbox": [222, 52, 281, 84],
+      "confidence": 0.74
+    },
+    {
+      "type": "service",
+      "label": "Articles",
+      "bbox": [282, 30, 341, 62],
+      "confidence": 0.73
+    },
+    {
+      "type": "database",
+      "label": "cassandraDB",
+      "bbox": [270, 85, 339, 118],
+      "confidence": 0.82
+    }
+  ]
+}

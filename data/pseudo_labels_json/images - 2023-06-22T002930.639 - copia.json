@@ -1,0 +1,17 @@
+{
+  "image_width": 264,
+  "image_height": 191,
+  "components": [
+    {
+      "type": "user",
+      "label": "Receptionist",
+      "bbox": [
+        8,
+        77,
+        55,
+        142
+      ],
+      "confidence": 0.83
+    }
+  ]
+}

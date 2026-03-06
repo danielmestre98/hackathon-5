@@ -1,0 +1,5 @@
+{
+  "image_width": 480,
+  "image_height": 352,
+  "components": []
+}

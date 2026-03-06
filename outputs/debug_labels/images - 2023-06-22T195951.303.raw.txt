@@ -1,0 +1,30 @@
+{
+  "image_width": 224,
+  "image_height": 225,
+  "components": [
+    {
+      "type": "client",
+      "label": "PC",
+      "bbox": [24, 28, 83, 83],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": "Print Server",
+      "bbox": [137, 27, 204, 85],
+      "confidence": 0.72
+    },
+    {
+      "type": "database",
+      "label": "DB Server",
+      "bbox": [23, 110, 87, 171],
+      "confidence": 0.72
+    },
+    {
+      "type": "external_system",
+      "label": "Printer",
+      "bbox": [140, 115, 203, 172],
+      "confidence": 0.68
+    }
+  ]
+}

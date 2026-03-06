@@ -1,0 +1,36 @@
+{
+  "image_width": 290,
+  "image_height": 174,
+  "components": [
+    {
+      "type": "user",
+      "label": "Worker",
+      "bbox": [0, 20, 10, 105],
+      "confidence": 0.55
+    },
+    {
+      "type": "service",
+      "label": ":Order",
+      "bbox": [83, 14, 126, 30],
+      "confidence": 0.72
+    },
+    {
+      "type": "service",
+      "label": ":Circuit",
+      "bbox": [148, 14, 191, 30],
+      "confidence": 0.7
+    },
+    {
+      "type": "service",
+      "label": ":Mail",
+      "bbox": [205, 14, 238, 30],
+      "confidence": 0.66
+    },
+    {
+      "type": "service",
+      "label": ":Notification",
+      "bbox": [249, 14, 289, 30],
+      "confidence": 0.6
+    }
+  ]
+}
